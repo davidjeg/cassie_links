@@ -20,7 +20,10 @@ export default function Navbar() {
   }, []);
   return (
     <nav
-      style={{ opacity }}
+      style={{
+        opacity,
+        pointerEvents: opacity === 0 ? "none" : "auto",
+      }}
       className="fixed flex items-center gap-2 px-4 z-20 w-full max-w-xl h-12 top-0
   duration-100 transition-opacity bg-zinc-900 text-zinc-200 font-semibold"
     >

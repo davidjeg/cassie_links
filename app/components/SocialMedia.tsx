@@ -19,6 +19,11 @@ const socialMedia = [
     icon: "./icons/instagram.png",
     url: "https://www.instagram.com/cass_13s6",
   },
+  {
+    name: "Telegram",
+    icon: "./icons/telegram.png",
+    url: "https://t.me/cassierbnf",
+  },
 ];
 export default function SocialMedia() {
   return (

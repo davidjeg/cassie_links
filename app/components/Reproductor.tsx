@@ -122,9 +122,12 @@ export default function AudioPlayer() {
       {/* Welcome screen */}
       <div
         onClick={handleEnter}
-        className={`fixed inset-0 z-[999] flex flex-col items-center justify-center bg-zinc-700/10 backdrop-blur-xl transition-opacity duration-700 cursor-pointer ${
-          entered ? "opacity-0 pointer-events-none" : "opacity-100"
-        }`}
+        className={`fixed inset-0 z-[999] flex flex-col items-center justify-center
+    bg-zinc-700/10 backdrop-blur-xl transition-opacity duration-700 ${
+      entered
+        ? "opacity-0 pointer-events-none"
+        : "opacity-100 pointer-events-auto"
+    }`}
       >
         <p className="text-white text-sm tracking-[0.3em] uppercase hover:opacity-50 transition-opacity">
           Click to continue
